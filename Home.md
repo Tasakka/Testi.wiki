@@ -10,7 +10,7 @@ Tämä on erittäin jännää!!!
 ## Tämä on erittäin jännää!!!
 ### Tämä on erittäin jännää!!!
 
-| eak | toka | kolmas | neljäs |
+| eka | toka | kolmas | neljäs |
 |:--: | :--: | :--: | :--: |
 |a|b|c|d|
 |a |b |c |d |
